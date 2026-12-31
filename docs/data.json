@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026年12月31日 00:01",
+  "generated_at": "2026年12月31日 05:56",
   "target_month": 12,
   "prev_month": 11,
   "stocks": [
@@ -2633,23 +2633,6 @@
       "sup_type": ""
     },
     {
-      "code": "3766",
-      "name": "システムズ・デザイン",
-      "market_str": "スタンダード（内国株式）",
-      "total_cap": 50.6,
-      "float_cap": 17.1,
-      "float_ratio": 33.8,
-      "eff_float_cap": 17.1,
-      "fiscal_month": 3,
-      "risk": "warning",
-      "growth_10yr": false,
-      "listing_years": null,
-      "reasons": [
-        "流通時価17億（基準10億に近接）"
-      ],
-      "sup_type": ""
-    },
-    {
       "code": "2304",
       "name": "ＣＳＳホールディングス",
       "market_str": "スタンダード（内国株式）",
@@ -2775,23 +2758,6 @@
       "total_cap": 71.5,
       "float_cap": 18.3,
       "float_ratio": 25.5,
-      "eff_float_cap": 18.3,
-      "fiscal_month": 3,
-      "risk": "warning",
-      "growth_10yr": false,
-      "listing_years": null,
-      "reasons": [
-        "流通時価18億（基準10億に近接）"
-      ],
-      "sup_type": ""
-    },
-    {
-      "code": "3768",
-      "name": "リスクモンスター",
-      "market_str": "スタンダード（内国株式）",
-      "total_cap": 40.0,
-      "float_cap": 18.3,
-      "float_ratio": 45.7,
       "eff_float_cap": 18.3,
       "fiscal_month": 3,
       "risk": "warning",
