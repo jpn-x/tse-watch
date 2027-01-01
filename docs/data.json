@@ -1,8 +1,145 @@
 {
-  "generated_at": "2026年12月31日 05:56",
-  "target_month": 12,
-  "prev_month": 11,
+  "generated_at": "2027年1月1日 00:01",
+  "target_month": 1,
+  "prev_month": 12,
   "stocks": [
+    {
+      "code": "2997",
+      "name": "ストレージ王",
+      "market_str": "グロース（内国株式）",
+      "total_cap": 25.2,
+      "float_cap": 4.0,
+      "float_ratio": 15.7,
+      "eff_float_cap": 4.0,
+      "fiscal_month": 1,
+      "risk": "danger",
+      "growth_10yr": false,
+      "listing_years": null,
+      "reasons": [
+        "流通時価4億 < 基準5億",
+        "流通比率16% < 基準25%"
+      ],
+      "sup_type": ""
+    },
+    {
+      "code": "3665",
+      "name": "エニグモ",
+      "market_str": "プライム（内国株式）",
+      "total_cap": 173.8,
+      "float_cap": 82.4,
+      "float_ratio": 47.4,
+      "eff_float_cap": 82.4,
+      "fiscal_month": 1,
+      "risk": "danger",
+      "growth_10yr": false,
+      "listing_years": null,
+      "reasons": [
+        "流通時価82億 < 基準100億"
+      ],
+      "sup_type": ""
+    },
+    {
+      "code": "1433",
+      "name": "ベステラ",
+      "market_str": "プライム（内国株式）",
+      "total_cap": 132.5,
+      "float_cap": 95.0,
+      "float_ratio": 71.7,
+      "eff_float_cap": 95.0,
+      "fiscal_month": 1,
+      "risk": "danger",
+      "growth_10yr": false,
+      "listing_years": null,
+      "reasons": [
+        "流通時価95億 < 基準100億"
+      ],
+      "sup_type": ""
+    },
+    {
+      "code": "3071",
+      "name": "ストリーム",
+      "market_str": "スタンダード（内国株式）",
+      "total_cap": 29.6,
+      "float_cap": 14.2,
+      "float_ratio": 48.0,
+      "eff_float_cap": 14.2,
+      "fiscal_month": 1,
+      "risk": "warning",
+      "growth_10yr": false,
+      "listing_years": null,
+      "reasons": [
+        "流通時価14億（基準10億に近接）"
+      ],
+      "sup_type": ""
+    },
+    {
+      "code": "3159",
+      "name": "丸善ＣＨＩホールディングス",
+      "market_str": "スタンダード（内国株式）",
+      "total_cap": 340.6,
+      "float_cap": 82.9,
+      "float_ratio": 24.3,
+      "eff_float_cap": 82.9,
+      "fiscal_month": 1,
+      "risk": "warning",
+      "growth_10yr": false,
+      "listing_years": null,
+      "reasons": [
+        "流通比率24% < 基準25%"
+      ],
+      "sup_type": ""
+    },
+    {
+      "code": "3657",
+      "name": "ポールトゥウィンホールディングス",
+      "market_str": "プライム（内国株式）",
+      "total_cap": 138.3,
+      "float_cap": 101.1,
+      "float_ratio": 73.2,
+      "eff_float_cap": 101.1,
+      "fiscal_month": 1,
+      "risk": "warning",
+      "growth_10yr": false,
+      "listing_years": null,
+      "reasons": [
+        "流通時価101億（基準100億に近接）"
+      ],
+      "sup_type": ""
+    },
+    {
+      "code": "3415",
+      "name": "ＴＯＫＹＯ　ＢＡＳＥ",
+      "market_str": "プライム（内国株式）",
+      "total_cap": 164.5,
+      "float_cap": 105.0,
+      "float_ratio": 63.8,
+      "eff_float_cap": 105.0,
+      "fiscal_month": 1,
+      "risk": "warning",
+      "growth_10yr": false,
+      "listing_years": null,
+      "reasons": [
+        "流通時価105億（基準100億に近接）"
+      ],
+      "sup_type": ""
+    },
+    {
+      "code": "2163",
+      "name": "アルトナー",
+      "market_str": "プライム（内国株式）",
+      "total_cap": 209.9,
+      "float_cap": 144.6,
+      "float_ratio": 68.9,
+      "eff_float_cap": 144.6,
+      "fiscal_month": 1,
+      "risk": "warning",
+      "growth_10yr": false,
+      "listing_years": null,
+      "reasons": [
+        "流通時価145億（基準100億に近接）"
+      ],
+      "sup_type": ""
+    },
     {
       "code": "3416",
       "name": "ピクスタ",
@@ -465,108 +602,6 @@
       "sup_type": ""
     },
     {
-      "code": "3192",
-      "name": "白鳩",
-      "market_str": "スタンダード（内国株式）",
-      "total_cap": 12.2,
-      "float_cap": 3.9,
-      "float_ratio": 32.1,
-      "eff_float_cap": 3.9,
-      "fiscal_month": 11,
-      "risk": "danger",
-      "growth_10yr": false,
-      "listing_years": null,
-      "reasons": [
-        "流通時価4億 < 基準10億"
-      ],
-      "sup_type": ""
-    },
-    {
-      "code": "2471",
-      "name": "エスプール",
-      "market_str": "プライム（内国株式）",
-      "total_cap": 166.4,
-      "float_cap": 90.5,
-      "float_ratio": 54.4,
-      "eff_float_cap": 90.5,
-      "fiscal_month": 11,
-      "risk": "danger",
-      "growth_10yr": false,
-      "listing_years": null,
-      "reasons": [
-        "流通時価90億 < 基準100億"
-      ],
-      "sup_type": ""
-    },
-    {
-      "code": "3089",
-      "name": "テクノアルファ",
-      "market_str": "スタンダード（内国株式）",
-      "total_cap": 15.7,
-      "float_cap": 11.5,
-      "float_ratio": 72.8,
-      "eff_float_cap": 11.5,
-      "fiscal_month": 11,
-      "risk": "warning",
-      "growth_10yr": false,
-      "listing_years": null,
-      "reasons": [
-        "流通時価12億（基準10億に近接）"
-      ],
-      "sup_type": ""
-    },
-    {
-      "code": "3266",
-      "name": "ファンドクリエーショングループ",
-      "market_str": "スタンダード（内国株式）",
-      "total_cap": 27.5,
-      "float_cap": 12.0,
-      "float_ratio": 43.6,
-      "eff_float_cap": 12.0,
-      "fiscal_month": 11,
-      "risk": "warning",
-      "growth_10yr": false,
-      "listing_years": null,
-      "reasons": [
-        "流通時価12億（基準10億に近接）"
-      ],
-      "sup_type": ""
-    },
-    {
-      "code": "3267",
-      "name": "フィル・カンパニー",
-      "market_str": "スタンダード（内国株式）",
-      "total_cap": 30.9,
-      "float_cap": 18.4,
-      "float_ratio": 59.6,
-      "eff_float_cap": 18.4,
-      "fiscal_month": 11,
-      "risk": "warning",
-      "growth_10yr": false,
-      "listing_years": null,
-      "reasons": [
-        "流通時価18億（基準10億に近接）"
-      ],
-      "sup_type": ""
-    },
-    {
-      "code": "3377",
-      "name": "バイク王＆カンパニー",
-      "market_str": "スタンダード（内国株式）",
-      "total_cap": 64.0,
-      "float_cap": 19.9,
-      "float_ratio": 31.0,
-      "eff_float_cap": 19.9,
-      "fiscal_month": 11,
-      "risk": "warning",
-      "growth_10yr": false,
-      "listing_years": null,
-      "reasons": [
-        "流通時価20億（基準10億に近接）"
-      ],
-      "sup_type": ""
-    },
-    {
       "code": "2673",
       "name": "夢みつけ隊",
       "market_str": "スタンダード（内国株式）",
@@ -597,23 +632,6 @@
       "listing_years": null,
       "reasons": [
         "流通時価4億 < 基準5億"
-      ],
-      "sup_type": "監理"
-    },
-    {
-      "code": "1382",
-      "name": "ホーブ",
-      "market_str": "スタンダード（内国株式）",
-      "total_cap": 8.5,
-      "float_cap": 5.1,
-      "float_ratio": 59.9,
-      "eff_float_cap": 5.1,
-      "fiscal_month": 6,
-      "risk": "danger",
-      "growth_10yr": false,
-      "listing_years": null,
-      "reasons": [
-        "流通時価5億 < 基準10億"
       ],
       "sup_type": "監理"
     },
@@ -690,20 +708,19 @@
       "sup_type": ""
     },
     {
-      "code": "2997",
-      "name": "ストレージ王",
-      "market_str": "グロース（内国株式）",
-      "total_cap": 25.2,
-      "float_cap": 4.0,
-      "float_ratio": 15.7,
-      "eff_float_cap": 4.0,
-      "fiscal_month": 1,
+      "code": "3192",
+      "name": "白鳩",
+      "market_str": "スタンダード（内国株式）",
+      "total_cap": 12.2,
+      "float_cap": 3.9,
+      "float_ratio": 32.1,
+      "eff_float_cap": 3.9,
+      "fiscal_month": 11,
       "risk": "danger",
       "growth_10yr": false,
       "listing_years": null,
       "reasons": [
-        "流通時価4億 < 基準5億",
-        "流通比率16% < 基準25%"
+        "流通時価4億 < 基準10億"
       ],
       "sup_type": ""
     },
@@ -769,6 +786,23 @@
       "float_ratio": 34.3,
       "eff_float_cap": 5.0,
       "fiscal_month": 8,
+      "risk": "danger",
+      "growth_10yr": false,
+      "listing_years": null,
+      "reasons": [
+        "流通時価5億 < 基準10億"
+      ],
+      "sup_type": ""
+    },
+    {
+      "code": "1382",
+      "name": "ホーブ",
+      "market_str": "スタンダード（内国株式）",
+      "total_cap": 8.5,
+      "float_cap": 5.1,
+      "float_ratio": 59.9,
+      "eff_float_cap": 5.1,
+      "fiscal_month": 6,
       "risk": "danger",
       "growth_10yr": false,
       "listing_years": null,
@@ -1434,23 +1468,6 @@
       "sup_type": ""
     },
     {
-      "code": "3665",
-      "name": "エニグモ",
-      "market_str": "プライム（内国株式）",
-      "total_cap": 173.8,
-      "float_cap": 82.4,
-      "float_ratio": 47.4,
-      "eff_float_cap": 82.4,
-      "fiscal_month": 1,
-      "risk": "danger",
-      "growth_10yr": false,
-      "listing_years": null,
-      "reasons": [
-        "流通時価82億 < 基準100億"
-      ],
-      "sup_type": ""
-    },
-    {
       "code": "3180",
       "name": "ビューティガレージ",
       "market_str": "プライム（内国株式）",
@@ -1468,6 +1485,23 @@
       "sup_type": ""
     },
     {
+      "code": "2471",
+      "name": "エスプール",
+      "market_str": "プライム（内国株式）",
+      "total_cap": 166.4,
+      "float_cap": 90.5,
+      "float_ratio": 54.4,
+      "eff_float_cap": 90.5,
+      "fiscal_month": 11,
+      "risk": "danger",
+      "growth_10yr": false,
+      "listing_years": null,
+      "reasons": [
+        "流通時価90億 < 基準100億"
+      ],
+      "sup_type": ""
+    },
+    {
       "code": "2335",
       "name": "キューブシステム",
       "market_str": "プライム（内国株式）",
@@ -1481,23 +1515,6 @@
       "listing_years": null,
       "reasons": [
         "流通時価92億 < 基準100億"
-      ],
-      "sup_type": ""
-    },
-    {
-      "code": "1433",
-      "name": "ベステラ",
-      "market_str": "プライム（内国株式）",
-      "total_cap": 132.5,
-      "float_cap": 95.0,
-      "float_ratio": 71.7,
-      "eff_float_cap": 95.0,
-      "fiscal_month": 1,
-      "risk": "danger",
-      "growth_10yr": false,
-      "listing_years": null,
-      "reasons": [
-        "流通時価95億 < 基準100億"
       ],
       "sup_type": ""
     },
@@ -1879,6 +1896,23 @@
       "sup_type": ""
     },
     {
+      "code": "3089",
+      "name": "テクノアルファ",
+      "market_str": "スタンダード（内国株式）",
+      "total_cap": 15.7,
+      "float_cap": 11.5,
+      "float_ratio": 72.8,
+      "eff_float_cap": 11.5,
+      "fiscal_month": 11,
+      "risk": "warning",
+      "growth_10yr": false,
+      "listing_years": null,
+      "reasons": [
+        "流通時価12億（基準10億に近接）"
+      ],
+      "sup_type": ""
+    },
+    {
       "code": "2736",
       "name": "フェスタリアホールディングス",
       "market_str": "スタンダード（内国株式）",
@@ -1978,6 +2012,23 @@
       "reasons": [
         "流通時価12億（基準10億に近接）",
         "流通比率16% < 基準25%"
+      ],
+      "sup_type": ""
+    },
+    {
+      "code": "3266",
+      "name": "ファンドクリエーショングループ",
+      "market_str": "スタンダード（内国株式）",
+      "total_cap": 27.5,
+      "float_cap": 12.0,
+      "float_ratio": 43.6,
+      "eff_float_cap": 12.0,
+      "fiscal_month": 11,
+      "risk": "warning",
+      "growth_10yr": false,
+      "listing_years": null,
+      "reasons": [
+        "流通時価12億（基準10億に近接）"
       ],
       "sup_type": ""
     },
@@ -2281,23 +2332,6 @@
       "float_ratio": 53.2,
       "eff_float_cap": 14.2,
       "fiscal_month": 6,
-      "risk": "warning",
-      "growth_10yr": false,
-      "listing_years": null,
-      "reasons": [
-        "流通時価14億（基準10億に近接）"
-      ],
-      "sup_type": ""
-    },
-    {
-      "code": "3071",
-      "name": "ストリーム",
-      "market_str": "スタンダード（内国株式）",
-      "total_cap": 29.6,
-      "float_cap": 14.2,
-      "float_ratio": 48.0,
-      "eff_float_cap": 14.2,
-      "fiscal_month": 1,
       "risk": "warning",
       "growth_10yr": false,
       "listing_years": null,
@@ -2769,6 +2803,23 @@
       "sup_type": ""
     },
     {
+      "code": "3267",
+      "name": "フィル・カンパニー",
+      "market_str": "スタンダード（内国株式）",
+      "total_cap": 30.9,
+      "float_cap": 18.4,
+      "float_ratio": 59.6,
+      "eff_float_cap": 18.4,
+      "fiscal_month": 11,
+      "risk": "warning",
+      "growth_10yr": false,
+      "listing_years": null,
+      "reasons": [
+        "流通時価18億（基準10億に近接）"
+      ],
+      "sup_type": ""
+    },
+    {
       "code": "3184",
       "name": "ＩＣＤＡホールディングス",
       "market_str": "スタンダード（内国株式）",
@@ -2880,6 +2931,23 @@
       "float_ratio": 46.8,
       "eff_float_cap": 19.9,
       "fiscal_month": 3,
+      "risk": "warning",
+      "growth_10yr": false,
+      "listing_years": null,
+      "reasons": [
+        "流通時価20億（基準10億に近接）"
+      ],
+      "sup_type": ""
+    },
+    {
+      "code": "3377",
+      "name": "バイク王＆カンパニー",
+      "market_str": "スタンダード（内国株式）",
+      "total_cap": 64.0,
+      "float_cap": 19.9,
+      "float_ratio": 31.0,
+      "eff_float_cap": 19.9,
+      "fiscal_month": 11,
       "risk": "warning",
       "growth_10yr": false,
       "listing_years": null,
@@ -3025,23 +3093,6 @@
       "sup_type": ""
     },
     {
-      "code": "3159",
-      "name": "丸善ＣＨＩホールディングス",
-      "market_str": "スタンダード（内国株式）",
-      "total_cap": 340.6,
-      "float_cap": 82.9,
-      "float_ratio": 24.3,
-      "eff_float_cap": 82.9,
-      "fiscal_month": 1,
-      "risk": "warning",
-      "growth_10yr": false,
-      "listing_years": null,
-      "reasons": [
-        "流通比率24% < 基準25%"
-      ],
-      "sup_type": ""
-    },
-    {
       "code": "2329",
       "name": "東北新社",
       "market_str": "スタンダード（内国株式）",
@@ -3072,40 +3123,6 @@
       "listing_years": null,
       "reasons": [
         "流通時価100億（基準100億に近接）"
-      ],
-      "sup_type": ""
-    },
-    {
-      "code": "3657",
-      "name": "ポールトゥウィンホールディングス",
-      "market_str": "プライム（内国株式）",
-      "total_cap": 138.3,
-      "float_cap": 101.1,
-      "float_ratio": 73.2,
-      "eff_float_cap": 101.1,
-      "fiscal_month": 1,
-      "risk": "warning",
-      "growth_10yr": false,
-      "listing_years": null,
-      "reasons": [
-        "流通時価101億（基準100億に近接）"
-      ],
-      "sup_type": ""
-    },
-    {
-      "code": "3415",
-      "name": "ＴＯＫＹＯ　ＢＡＳＥ",
-      "market_str": "プライム（内国株式）",
-      "total_cap": 164.5,
-      "float_cap": 105.0,
-      "float_ratio": 63.8,
-      "eff_float_cap": 105.0,
-      "fiscal_month": 1,
-      "risk": "warning",
-      "growth_10yr": false,
-      "listing_years": null,
-      "reasons": [
-        "流通時価105億（基準100億に近接）"
       ],
       "sup_type": ""
     },
@@ -3429,23 +3446,6 @@
       "listing_years": null,
       "reasons": [
         "流通時価140億（基準100億に近接）"
-      ],
-      "sup_type": ""
-    },
-    {
-      "code": "2163",
-      "name": "アルトナー",
-      "market_str": "プライム（内国株式）",
-      "total_cap": 209.9,
-      "float_cap": 144.6,
-      "float_ratio": 68.9,
-      "eff_float_cap": 144.6,
-      "fiscal_month": 1,
-      "risk": "warning",
-      "growth_10yr": false,
-      "listing_years": null,
-      "reasons": [
-        "流通時価145億（基準100億に近接）"
       ],
       "sup_type": ""
     },
@@ -4254,12 +4254,6 @@
     {
       "code": "4760",
       "name": "アルファ",
-      "type": "監理",
-      "reason": ""
-    },
-    {
-      "code": "1382",
-      "name": "ホーブ",
       "type": "監理",
       "reason": ""
     }
